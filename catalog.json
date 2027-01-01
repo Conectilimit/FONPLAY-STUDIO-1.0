@@ -2,6 +2,19 @@
   "studio": "FonPlay Studio",
   "version": "1.0",
   "bridge": "bridge.js",
-  "games": []
+  "games": [
+    {
+      "id": "quiz-relampago-01",
+      "title": "Quiz Relâmpago",
+      "entry": "./games/quiz-relampago-01/index.html",
+      "bridgeVersion": "1.0",
+      "events": ["like", "gift", "comment", "follow", "reset"],
+      "generatedBy": {
+        "mode": "ai-studio",
+        "promptSummary": "Quiz rápido para chat com placar por presentes e comentários",
+        "createdAt": "2027-01-01"
+      },
+      "status": "draft"
+    }
+  ]
 }
-
