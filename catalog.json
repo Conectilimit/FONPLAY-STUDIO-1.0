@@ -1,1 +1,7 @@
+{
+  "studio": "FonPlay Studio",
+  "version": "1.0",
+  "bridge": "bridge.js",
+  "games": []
+}
 
